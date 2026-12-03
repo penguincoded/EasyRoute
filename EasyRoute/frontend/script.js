@@ -51,3 +51,4 @@ L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", {
 // =========================
 
 const marker = L.marker([13.7563, 100.5018]).addTo(map);
+marker.bindPopup("EasyRoute starting location").openPopup();
