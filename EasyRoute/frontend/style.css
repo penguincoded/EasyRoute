@@ -1,0 +1,194 @@
+
+/* =========================
+   1. Global Settings
+========================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f5f8fc;
+    color: #1e293b;
+}
+
+/* =========================
+   2. Navigation Bar
+========================= */
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    padding: 20px 8%;
+    background-color: white;
+
+    border-bottom: 1px solid #e2e8f0;
+}
+
+.logo {
+    color: #2563eb;
+    font-size: 26px;
+    font-weight: bold;
+}
+
+.nav-links {
+    display: flex;
+    gap: 30px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #475569;
+    font-weight: 500;
+    transition: color 0.2s;
+}
+
+.nav-links a:hover {
+    color: #2563eb;
+}
+
+/* =========================
+   3. Hero Section
+========================= */
+
+.hero {
+    text-align: center;
+    padding: 65px 20px 35px;
+}
+
+.hero h2 {
+    font-size: 38px;
+    margin-bottom: 12px;
+    color: #172554;
+}
+
+.hero p {
+    color: #64748b;
+    font-size: 17px;
+}
+
+/* =========================
+   4. Search Section
+========================= */
+
+.search-section {
+    background-color: white;
+
+    max-width: 750px;
+    margin: 20px auto;
+    padding: 30px;
+
+    border-radius: 16px;
+    border: 1px solid #e2e8f0;
+}
+
+.search-section h2 {
+    font-size: 21px;
+    margin-bottom: 22px;
+}
+
+.search-form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.search-form input {
+    padding: 14px 16px;
+
+    border: 1px solid #cbd5e1;
+    border-radius: 9px;
+
+    font-size: 15px;
+    outline: none;
+}
+
+.search-form input:focus {
+    border-color: #2563eb;
+}
+
+.search-form button {
+    padding: 15px;
+
+    background-color: #2563eb;
+    color: white;
+
+    border: none;
+    border-radius: 9px;
+
+    font-size: 16px;
+    font-weight: bold;
+
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+.search-form button:hover {
+    background-color: #1d4ed8;
+}
+
+/* =========================
+   5. Map Section
+========================= */
+
+.map-section {
+    max-width: 1100px;
+    margin: 40px auto;
+    padding: 0 20px;
+}
+
+.map-section h2 {
+    margin-bottom: 15px;
+}
+
+#map {
+    height: 350px;
+
+    background-color: #e2e8f0;
+
+    border: 1px solid #cbd5e1;
+    border-radius: 16px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    color: #64748b;
+}
+
+/* =========================
+   6. Responsive Design
+========================= */
+
+@media (max-width: 600px) {
+
+    .navbar {
+        padding: 18px 5%;
+    }
+
+    .nav-links {
+        gap: 12px;
+    }
+
+    .nav-links a {
+        font-size: 13px;
+    }
+
+    .hero h2 {
+        font-size: 29px;
+    }
+
+    .search-section {
+        margin: 20px 15px;
+        padding: 22px;
+    }
+
+    .map-section {
+        margin-top: 30px;
+    }
+}

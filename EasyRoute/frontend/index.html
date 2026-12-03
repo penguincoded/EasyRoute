@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>EasyRoute - Accessible Navigation</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+</head>
+
+<body>
+
+    <!-- Navigation Bar -->
+    <header>
+        <nav class="navbar">
+            <h1 class="logo">EasyRoute</h1>
+
+            <div class="nav-links">
+                <a href="#">Explore</a>
+                <a href="#">Report</a>
+                <a href="#">About</a>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+
+        <section class="hero">
+            <h2>Travel without barriers.</h2>
+            <p>Find routes that work for you.</p>
+        </section>
+
+        <!-- Route Search -->
+        <section class="search-section">
+
+            <h2>Where would you like to go?</h2>
+
+            <div class="search-form">
+                <input type="text" id="start-location" placeholder="Starting location">
+
+                <input type="text" id="destination" placeholder="Destination">
+
+                <button id="search-button">
+                    Find accessible routes
+                </button>
+            </div>
+
+        </section>
+
+        <!-- Map -->
+        <section class="map-section">
+            <h2>Explore the map</h2>
+            <div id="map"></div>
+        </section>
+
+    </main>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
